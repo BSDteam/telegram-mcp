@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# doctrine config (tokens!) and runtime state (db + lock)
+.env
+.data/
+
+# database artifacts
+*.db
+*.db-shm
+*.db-wal
+
+# misc
+npm-debug.log*
+.DS_Store

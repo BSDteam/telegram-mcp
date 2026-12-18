@@ -1,0 +1,25 @@
+{
+  "name": "telegram-bots-mcp",
+  "version": "1.0.0",
+  "description": "Telegram Bot API MCP server with doctrine-driven trust tiers: .env allowlist (trusted), runtime temporary trust pool, silent drop for everyone else; SEP-3415 push events",
+  "main": "server.mjs",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node test_stdio.mjs"
+  },
+  "keywords": [
+    "telegram",
+    "mcp",
+    "bot-api",
+    "sep-3415",
+    "opencode"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.6.0",
+    "zod": "4.6.7"
+  }
+}
